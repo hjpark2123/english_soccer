@@ -58,6 +58,10 @@ img{-webkit-user-drag:none;pointer-events:none}
 .rchip.sel{background:var(--yellow);color:#111;border-color:var(--yellow)}
 .rchip:disabled{opacity:.35}
 .center{display:flex;justify-content:center}
+.howto{width:100%;background:#0b1424b3;border:2px solid #fff3;border-radius:16px;padding:8px 12px;margin:6px 0;color:#fff;font:600 13px/1.35 Paperlogy}
+.howto b{display:block;font:800 14px Paperlogy;color:var(--yellow);margin-bottom:3px}
+.howto ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}.howto li{display:flex;align-items:center;gap:5px}.howto li:last-child{grid-column:1/3}.howto i{font-style:normal;width:1.3em;text-align:center}
+
 /* 킥오프 */
 #kick{align-items:center;justify-content:center;text-align:center;gap:12px;background:radial-gradient(ellipse at 50% 48%,#0b142400 0%,#0b1424aa 70%),linear-gradient(#0b1424e6,#0b1424a6 40%,#0b1424b3 70%,#0b1424f2),url(img/pitch_bg.webp) center 30%/cover,#16301c}
 #kick #kRound{font:800 17px Paperlogy;background:#0009;border-radius:999px;padding:8px 16px}
@@ -144,9 +148,10 @@ img{-webkit-user-drag:none;pointer-events:none}
  #select #seasons{grid-column:2;grid-row:2;align-self:start;margin-top:0}
  #select #rounds{grid-column:2;grid-row:3;align-self:start;margin-top:12px}
  #select .center{grid-column:2;grid-row:5;align-self:end;padding-bottom:4px}
+ #select .howto{grid-column:2;grid-row:4;align-self:end;margin:10px 0 8px;padding:clamp(8px,1.4vh,14px) 16px;font-size:clamp(13px,2.1vh,18px)}#select .howto b{font-size:clamp(15px,2.4vh,21px);margin-bottom:4px}#select .howto ol{grid-template-columns:1fr 1fr;gap:clamp(2px,.6vh,6px) 12px}#select .howto li:last-child{grid-column:1/3}
  #select #seasons{grid-template-columns:repeat(2,1fr);gap:10px}
- #select #seasons .rchip{padding:10px 8px;font-size:clamp(20px,3.4vh,30px);min-height:clamp(76px,15vh,130px);line-height:1.2;border-radius:18px}#select #seasons .rchip small{font-size:clamp(14px,2.3vh,20px)}
- #select #rounds{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%}#select #rounds .rchip{padding:10px 6px;font-size:clamp(18px,2.9vh,24px);min-height:clamp(54px,9vh,76px)}
+ #select #seasons .rchip{padding:10px 8px;font-size:clamp(19px,3.1vh,28px);min-height:clamp(64px,12vh,112px);line-height:1.2;border-radius:18px}#select #seasons .rchip small{font-size:clamp(14px,2.3vh,20px)}
+ #select #rounds{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:100%}#select #rounds .rchip{padding:10px 6px;font-size:clamp(18px,2.9vh,24px);min-height:clamp(48px,7.5vh,66px)}
  .vs{height:46vh}
  #play{background-image:url(img/pitch_wide.webp)}
  #kick{background:radial-gradient(ellipse at 50% 48%,#0b142400 0%,#0b1424aa 70%),linear-gradient(#0b1424e6,#0b1424a6 40%,#0b1424b3 70%,#0b1424f2),url(img/pitch_wide.webp) center 40%/cover,#16301c}
@@ -180,6 +185,7 @@ img{-webkit-user-drag:none;pointer-events:none}
   <div class="title2"><button class="home" data-home aria-label="처음으로"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="#fff"/></svg></button>우리 팀 선수를 골라요</div>
   <div class="players" id="players"></div>
   <div class="rounds" id="seasons"></div><div class="rounds" id="rounds"></div>
+  <div class="howto"><b>놀이 방법</b><ol><li><i>🎧</i>영어 단어를 잘 들어요</li><li><i>⚽</i>맞는 그림을 골대에서 콕!</li><li><i>🏆</i>5골이면 다음 라운드</li><li><i>❤️</i>하트 3개를 다 잃으면 다시 도전</li><li><i>🔊</i>못 들었으면 ‘다시 듣기’를 눌러요</li></ol></div>
   <div class="center"><button class="btn" id="goKick">이 선수로 출전!</button></div>
  </section>
 
